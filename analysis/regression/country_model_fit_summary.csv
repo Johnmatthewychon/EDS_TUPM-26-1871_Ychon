@@ -1,0 +1,3 @@
+Model,Observations,R_squared,Adjusted_R_squared
+Country fixed effects,1597,0.6410589278327544,0.6378824581675575
+Country interactions,1494,0.6086125613739015,0.6041047114710264
