@@ -1,0 +1,41 @@
+﻿WATER QUALITY DATA ANALYSIS PROJECT
+TUP Manila - BSECE
+
+Student: Ychon
+Student ID: TUPM-26-1871
+Section: BSECE-1B
+
+PROJECT DESCRIPTION:
+This project analyzes global water quality datasets
+using Python and Pandas.
+
+DATASETS ANALYZED:
+- Arsenic
+- Cadmium
+- Chromium
+- Copper
+- Iron
+- Lead
+- Manganese
+- Mercury
+- Nickel
+- Zinc
+- pH
+
+ANALYSIS PERFORMED:
+- Total records
+- Valid numerical values
+- Number of monitoring stations
+- Earliest and latest sample dates
+- Minimum values
+- Average values
+- Maximum values
+
+OUTPUT:
+reports/water_quality_summary.csv
+
+LIBRARIES:
+- Python
+- Pandas
+- NumPy
+

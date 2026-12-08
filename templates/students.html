@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Student Management</h1>
+{% if current_user.role == "admin" %}
+<h2>Add Student</h2>
+<form method="POST">
+<input name="full_name" placeholder="Full name" required>
+<input name="email" type="email" placeholder="Email" required>
+<button type="submit">Add Student</button>
+</form>
+{% endif %}
+<h2>Student List</h2>
+<table>
+<tr><th>ID</th><th>Name</th><th>Email</th>{% if current_user.role == "admin" %}<th>Action</th>{% endif %}</tr>
+{% for student in students %}
+<tr><td>{{ student.id }}</td><td>{{ student.full_name }}</td><td>{{ student.email }}</td>
+{% if current_user.role == "admin" %}
+<td><form method="POST" action="{{ url_for('delete_student', student_id=student.id) }}"><button>Delete</button></form></td>
+{% endif %}</tr>
+{% else %}
+<tr><td colspan="4">No students found.</td></tr>
+{% endfor %}
+</table>
+{% endblock %}

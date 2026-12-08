@@ -1,0 +1,524 @@
+
+FILE: data/raw/GFQA_v3\Alkalinity.csv
+SIZE: 18551073 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Alk-Tot', '0', '', '201.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Alk-Tot', '0', '', '81.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-06-06', '13:20', '0.3', 'Alk-Tot', '0', '', '148.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-09-18', '08:50', '0.3', 'Alk-Tot', '0', '', '142.0', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Aluminium.csv
+SIZE: 14562733 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['AUT00007', '2004-01-20', '12:00', '0.3', 'Al-Tot', '0', '', '0.178', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['AUT00007', '2004-02-18', '12:00', '0.3', 'Al-Tot', '0', '', '0.06', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['AUT00007', '2004-03-18', '12:00', '0.3', 'Al-Tot', '0', '', '0.78', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['AUT00007', '2004-04-21', '12:00', '0.3', 'Al-Tot', '0', '', '0.338', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Antimony.csv
+SIZE: 7362529 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00071', '2019-01-15', '12:00', '0.3', 'Sb-Tot', '0', '<', '0.0024', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00071', '2019-01-15', '12:00', '0.3', 'Sb-Tot', '0', '<', '0.0024', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00071', '2019-02-05', '12:00', '0.3', 'Sb-Tot', '0', '<', '0.0024', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00071', '2019-02-05', '12:00', '0.3', 'Sb-Tot', '0', '<', '0.0024', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Arsenic.csv
+SIZE: 30585144 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'As-Dis', '0', '', '0.003', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'As-Tot', '0', '', '0.011', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'As-Dis', '0', '', '0.002', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'As-Tot', '0', '', '0.067', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Barium.csv
+SIZE: 7835651 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00071', '2018-01-16', '12:00', '0.3', 'Ba-Tot', '0', '', '0.02', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00071', '2018-01-16', '12:00', '0.3', 'Ba-Tot', '0', '', '0.02', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00071', '2018-02-08', '12:00', '0.3', 'Ba-Tot', '0', '', '0.018', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00071', '2018-02-08', '12:00', '0.3', 'Ba-Tot', '0', '', '0.018', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Berillium.csv
+SIZE: 6893309 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00071', '2019-01-15', '12:00', '0.3', 'Be-Tot', '0', '<', '0.0003', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00071', '2019-01-15', '12:00', '0.3', 'Be-Tot', '0', '<', '0.0003', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00071', '2019-02-05', '12:00', '0.3', 'Be-Tot', '0', '<', '0.0003', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00071', '2019-02-05', '12:00', '0.3', 'Be-Tot', '0', '<', '0.0003', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Bicarbonate.csv
+SIZE: 20271026 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['AUT00009', '2021-01-12', '12:00', '0.0', 'HCO3', '0', '', '80.5427', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['AUT00009', '2021-02-01', '12:00', '0.0', 'HCO3', '0', '', '79.93253', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['AUT00009', '2021-03-01', '12:00', '0.0', 'HCO3', '0', '', '66.50875', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['AUT00009', '2021-04-06', '12:00', '0.0', 'HCO3', '0', '', '64.06806', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Bismuth.csv
+SIZE: 2229621 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 221: invalid start byte
+
+FILE: data/raw/GFQA_v3\Boron.csv
+SIZE: 11220708 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'B-Dis', '0', '', '0.812', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'B-Tot', '0', '', '1.625', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'B-Dis', '0', '', '0.427', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'B-Tot', '0', '', '0.491', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Bromium.csv
+SIZE: 473734 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00080', '2008-09-30', '12:00', '0.3', 'Br-Tot', '0', '', '2e-05', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00080', '2019-03-13', '12:00', '0.3', 'Br-Tot', '0', '<', '0.05', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00080', '2019-10-24', '12:00', '0.3', 'Br-Tot', '0', '<', '0.05', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00080', '2020-03-11', '12:00', '0.3', 'Br-Tot', '0', '<', '0.05', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Cadmium.csv
+SIZE: 36350386 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 213: invalid start byte
+
+FILE: data/raw/GFQA_v3\Caesium.csv
+SIZE: 1574703 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 220: invalid start byte
+
+FILE: data/raw/GFQA_v3\Calcium.csv
+SIZE: 29630709 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Ca-Dis', '0', '', '73.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Ca-Tot', '0', '', '74.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Ca-Dis', '0', '', '52.7', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Ca-Tot', '0', '', '67.4', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Carbon.csv
+SIZE: 46181768 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2021-12-02', '12:00', '0.3', 'DOC', '0', '', '5.28', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['AUT00009', '2021-01-12', '12:00', '0.0', 'DOC', '0', '', '0.9', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['AUT00009', '2021-01-12', '12:00', '0.0', 'TOC', '0', '', '1.1', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['AUT00009', '2021-02-01', '12:00', '0.0', 'DOC', '0', '', '0.9', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Cerium.csv
+SIZE: 1564165 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 220: invalid start byte
+
+FILE: data/raw/GFQA_v3\Chloride.csv
+SIZE: 36478830 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Cl-Tot', '0', '', '222.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Cl-Tot', '0', '', '33.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-06-06', '13:20', '0.3', 'Cl-Tot', '0', '', '95.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-09-18', '08:50', '0.3', 'Cl-Tot', '0', '', '208.0', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Chromium.csv
+SIZE: 34359149 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Cr-Dis', '0', '<', '0.001', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Cr-Tot', '0', '', '0.025', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Cr-Dis', '0', '<', '0.001', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Cr-Tot', '0', '', '0.102', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Cobalt.csv
+SIZE: 9635535 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00071', '2013-01-14', '12:00', '0.3', 'Co-Dis', '0', '', '0.00051', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00071', '2013-01-14', '12:00', '0.3', 'Co-Dis', '0', '', '0.00051', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00071', '2013-02-06', '12:00', '0.3', 'Co-Dis', '0', '<', '0.0004', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00071', '2013-02-06', '12:00', '0.3', 'Co-Dis', '0', '<', '0.0004', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Copper.csv
+SIZE: 28448872 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Cu-Dis', '0', '', '0.016', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Cu-Dis', '0', '', '0.003', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Cu-Dis', '0', '', '0.002', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Cu-Dis', '0', '', '0.127', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Cyanide.csv
+SIZE: 4563477 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'CN-Tot', '0', '<', '0.003', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2012-03-14', '12:20', '0.3', 'CN-Tot', '0', '<', '0.003', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-06-06', '13:20', '0.3', 'CN-Tot', '0', '<', '0.003', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-09-18', '08:50', '0.3', 'CN-Tot', '0', '<', '0.003', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Dissolved_Gas.csv
+SIZE: 67713349 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00003', '2018-08-22', '10:45', '0.25', 'O2-Dis', '0', '', '8.6', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00003', '2018-08-22', '10:45', '0.25', 'O2-Dis-Sat', '0', '', '89.4', '%', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00003', '2018-11-15', '15:47', '0.2', 'O2-Dis', '0', '', '2.9', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00003', '2018-11-15', '15:47', '0.2', 'O2-Dis-Sat', '0', '', '37.8', '%', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Electrical_Conductance.csv
+SIZE: 43795392 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 211: invalid start byte
+
+FILE: data/raw/GFQA_v3\Fluoride.csv
+SIZE: 10291570 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00071', '2018-01-16', '12:00', '0.3', 'F-Tot', '0', '', '0.48', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00071', '2018-01-16', '12:00', '0.3', 'F-Tot', '0', '', '0.48', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00071', '2018-02-08', '12:00', '0.3', 'F-Tot', '0', '', '0.46', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00071', '2018-02-08', '12:00', '0.3', 'F-Tot', '0', '', '0.46', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Flux.csv
+SIZE: 3724845 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb3 in position 216: invalid start byte
+
+FILE: data/raw/GFQA_v3\Gallium.csv
+SIZE: 2180808 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 220: invalid start byte
+
+FILE: data/raw/GFQA_v3\GEMStat_methods_metadata.csv
+SIZE: 521959 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 146: invalid start byte
+
+FILE: data/raw/GFQA_v3\GEMStat_parameter_metadata.csv
+SIZE: 146762 bytes
+COLUMNS: ['Parameter Code', 'Parameter Name', 'Parameter Long Name', 'Parameter Group', 'EC Number', 'CAS Number', 'ChEBI Number', 'Parameter Description']
+SAMPLE 1: ['1112TTCETA', 'Tetrachloroethane', '1,1,1,2-Tetrachloroethane', '/Chemical/Organic/Halocarbon', '211-135-1', '630-20-6', '34024', '1,1,1,2-Tetrachloroethane is a chlorinated hydrocarbon. It is a colorless liquid with a sweet chloroform-like odor. It is used as a solvent and in the production of wood stains and varnishes. (source: https://en.wikipedia.org/wiki/1,1,1,2-Tetrachloroethane']
+SAMPLE 2: ['111TCA', 'Methyl Chloroform', '1,1,1-Trichloroethane', '/Chemical/Organic/Volatile Organic Compound', '200-756-3', '71-55-6', '36015', 'C2H3Cl3 | A chloroalkane also known as methyl chloroform. This colourless, sweet-smelling liquid was once produced industrially in large quantities for use as a solvent. It is regulated by the Montreal Protocol as an ozone-depleting substance and its use i']
+SAMPLE 3: ['1122TTCETA', 'Tetrachloroethane', '1,1,2,2-Tetrachloroethane', '/Chemical/Organic/Halocarbon', '201-197-8', '79-34-5', '36026', '1,1,2,2-Tetrachloroethane is a chlorinated derivative of ethane. It has the highest solvent power of any chlorinated hydrocarbon. As a refrigerant, it is used under the name R-130. It was once widely used as a solvent and as an intermediate in the industri']
+SAMPLE 4: ['112TCA', '1,1,2-TCA', '1,1,2-Trichloroethane', '/Chemical/Organic/Volatile Organic Compound', '201-166-9', '79-00-5', '36018', 'C2H3Cl3 | An organochloride solvent. It is used as a solvent and as an intermediate in the synthesis of 1,1-dichloroethane. 1,1,2-TCA is a central nervous system depressant and inhalation of vapors may cause dizziness, drowsiness, headache, nausea, shortne']
+
+FILE: data/raw/GFQA_v3\GEMStat_station_metadata.csv
+SIZE: 3571887 bytes
+ERROR: 'utf-8' codec can't decode byte 0xfa in position 652: invalid start byte
+
+FILE: data/raw/GFQA_v3\Halocarbon.csv
+SIZE: 51292316 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 210: invalid start byte
+
+FILE: data/raw/GFQA_v3\Hardness.csv
+SIZE: 27842172 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'H-T', '0', '', '441.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2012-03-14', '12:20', '0.3', 'H-T', '0', '', '172.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-06-06', '13:20', '0.3', 'H-T', '0', '', '314.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-09-18', '08:50', '0.3', 'H-T', '0', '', '510.0', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Hydroxide.csv
+SIZE: 831648 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['CAN00061', '2000-03-07', '12:45', '0.3', 'OH', 'VMV_351', '', '0.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['CAN00061', '2000-06-13', '13:00', '0.3', 'OH', 'VMV_351', '', '0.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['CAN00061', '2000-09-20', '13:20', '0.3', 'OH', 'VMV_351', '', '0.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['CAN00061', '2000-12-05', '13:00', '0.3', 'OH', 'VMV_351', '', '0.0', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Indicator_Organism.csv
+SIZE: 28624261 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['CAN00054', '2001-05-08', '13:45', '0.3', 'FECALCOLI', 'FCOLI-MF', '', '1.42', '1/100 ml', 'Fair', '', '', '']
+SAMPLE 2: ['CAN00054', '2001-08-08', '09:15', '0.3', 'FECALCOLI', 'FCOLI-MF', '', '2.61', '1/100 ml', 'Fair', '', '', '']
+SAMPLE 3: ['CAN00054', '2001-08-08', '12:10', '1.0', 'FECALCOLI', 'FCOLI-MF', '', '2.61', '1/100 ml', 'Fair', '', '', '']
+SAMPLE 4: ['CAN00054', '2001-08-08', '12:20', '1.0', 'FECALCOLI', 'FCOLI-MF', '', '2.62', '1/100 ml', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Iron.csv
+SIZE: 28066184 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Fe-Dis', '0', '', '0.172', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Fe-Tot', '0', '', '14.98', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Fe-Dis', '0', '', '0.127', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Fe-Tot', '0', '', '124.0', 'mg/l', 'Pending review', '', '', '']
+
+FILE: data/raw/GFQA_v3\Lanthanum.csv
+SIZE: 2232999 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 220: invalid start byte
+
+FILE: data/raw/GFQA_v3\Lead.csv
+SIZE: 40765015 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Pb-Dis', '0', '<', '0.001', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Pb-Tot', '0', '', '0.017', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Pb-Dis', '0', '<', '0.001', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Pb-Tot', '0', '', '0.121', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Lithium.csv
+SIZE: 3814328 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 342: invalid start byte
+
+FILE: data/raw/GFQA_v3\Magnesium.csv
+SIZE: 27927060 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Mg-Dis', '0', '', '53.2', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Mg-Tot', '0', '', '48.5', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Mg-Dis', '0', '', '19.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Mg-Tot', '0', '', '35.3', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Manganese.csv
+SIZE: 20286371 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Mn-Dis', '0', '', '0.007', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Mn-Tot', '0', '', '0.224', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Mn-Dis', '0', '', '0.002', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Mn-Tot', '0', '', '1.92', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Mercury.csv
+SIZE: 31175171 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 213: invalid start byte
+
+FILE: data/raw/GFQA_v3\Molybdenum.csv
+SIZE: 6938328 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00071', '2019-01-15', '12:00', '0.3', 'Mo-Tot', '0', '', '0.00633', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00071', '2019-01-15', '12:00', '0.3', 'Mo-Tot', '0', '', '0.00633', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00071', '2019-02-05', '12:00', '0.3', 'Mo-Tot', '0', '', '0.00215', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00071', '2019-02-05', '12:00', '0.3', 'Mo-Tot', '0', '', '0.00215', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Nickel.csv
+SIZE: 39456553 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Ni-Dis', '0', '', '0.003', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Ni-Tot', '0', '', '0.014', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Ni-Dis', '0', '', '0.002', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Ni-Tot', '0', '', '0.14', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Niobium.csv
+SIZE: 1584201 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 220: invalid start byte
+
+FILE: data/raw/GFQA_v3\Optical.csv
+SIZE: 36011204 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00003', '2018-08-22', '10:45', '0.25', 'TURB', '0', '', '29.0', 'NTU', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00003', '2018-11-15', '15:47', '0.2', 'TURB', '0', '', '311.0', 'NTU', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00003', '2019-02-21', '18:21', '0.2', 'TURB', '0', '', '257.0', 'NTU', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00003', '2019-05-08', '15:06', '0.18', 'TURB', '0', '', '258.0', 'NTU', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Organic.csv
+SIZE: 14994609 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 213: invalid start byte
+
+FILE: data/raw/GFQA_v3\Other_Nitrogen.csv
+SIZE: 92596655 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00003', '2018-08-22', '10:45', '0.25', 'NH4N', '0', '<', '0.08', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00003', '2018-11-15', '15:47', '0.2', 'NH4N', '0', '', '0.26', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00003', '2019-02-21', '18:21', '0.2', 'NH4N', '0', '', '0.41', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00003', '2019-08-26', '15:55', '0.27', 'NH4N', '0', '<', '0.08', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Oxidized_Nitrogen.csv
+SIZE: 110643053 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00003', '2018-08-22', '10:45', '0.25', 'NOxN', '0', '<', '0.1', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00003', '2018-08-22', '10:45', '0.25', 'NO2N', '0', '<', '0.02', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00003', '2018-08-22', '10:45', '0.25', 'NO3N', '0', '<', '0.1', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00003', '2018-11-15', '15:47', '0.2', 'NOxN', '0', '<', '0.1', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Oxygen_Demand.csv
+SIZE: 39142174 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'BOD', '0', '', '15.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'COD', '0', '', '13.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'BOD', '0', '<', '2.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'COD', '0', '', '4.0', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\PAH.csv
+SIZE: 162316386 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 209: invalid start byte
+
+FILE: data/raw/GFQA_v3\Persistent_Organic_Pesticides.csv
+SIZE: 237323567 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 215: invalid start byte
+
+FILE: data/raw/GFQA_v3\Pesticides_C_D.csv
+SIZE: 309838423 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 211: invalid start byte
+
+FILE: data/raw/GFQA_v3\Pesticides_E_to_L.csv
+SIZE: 144140602 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 218: invalid start byte
+
+FILE: data/raw/GFQA_v3\Pesticides_M_to_R.csv
+SIZE: 262224333 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 218: invalid start byte
+
+FILE: data/raw/GFQA_v3\Pesticides_S_to_Z.csv
+SIZE: 133009624 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 214: invalid start byte
+
+FILE: data/raw/GFQA_v3\Pesticide_A_B.csv
+SIZE: 138048269 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 214: invalid start byte
+
+FILE: data/raw/GFQA_v3\PFAS.csv
+SIZE: 6533883 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 212: invalid start byte
+
+FILE: data/raw/GFQA_v3\pH.csv
+SIZE: 51983809 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00003', '2018-08-22', '10:45', '0.25', 'pH', '0', '', '7.75', '---', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00003', '2018-11-15', '15:47', '0.2', 'pH', '0', '', '7.16', '---', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00003', '2019-02-21', '18:21', '0.2', 'pH', '0', '', '7.56', '---', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00003', '2019-05-08', '15:06', '0.18', 'pH', '0', '', '7.1', '---', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Pharmaceuticals.csv
+SIZE: 10926375 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 211: invalid start byte
+
+FILE: data/raw/GFQA_v3\Phenyl.csv
+SIZE: 25913699 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 215: invalid start byte
+
+FILE: data/raw/GFQA_v3\Phosphorus.csv
+SIZE: 85376962 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00003', '2018-11-15', '15:47', '0.2', 'DRP', '0', '', '1.3', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00003', '2019-05-08', '15:06', '0.18', 'DRP', '0', '<', '0.1', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00003', '2019-08-26', '15:55', '0.27', 'DRP', '0', '<', '0.1', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00003', '2019-11-06', '14:10', '0.27', 'DRP', '0', '<', '0.1', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Phytoplankton.csv
+SIZE: 175948 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb3 in position 228: invalid start byte
+
+FILE: data/raw/GFQA_v3\Pigment.csv
+SIZE: 6802405 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['AUT00235', '2010-01-13', '12:00', '0.3', 'Chl-a', '0', '', '0.005', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['AUT00235', '2010-02-09', '12:00', '0.3', 'Chl-a', '0', '', '0.0055', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['AUT00235', '2010-03-08', '12:00', '0.3', 'Chl-a', '0', '', '0.0146', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['AUT00235', '2010-04-06', '12:00', '0.3', 'Chl-a', '0', '', '0.0056', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Platinum.csv
+SIZE: 1596126 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 221: invalid start byte
+
+FILE: data/raw/GFQA_v3\Potassium.csv
+SIZE: 23982417 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'K-Dis', '0', '', '7.1', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'K-Tot', '0', '', '7.4', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'K-Dis', '0', '', '4.5', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'K-Tot', '0', '', '6.3', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Rubidium.csv
+SIZE: 2234148 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 219: invalid start byte
+
+FILE: data/raw/GFQA_v3\Salinity.csv
+SIZE: 65652 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['CAN00147', '2013-12-10', '12:33', '0.3', 'Sal', 'VMV_10353', '', '0.17', 'ppt', 'Fair', '', '', '']
+SAMPLE 2: ['CAN00147', '2016-02-15', '09:35', '0.3', 'Sal', 'VMV_923', '<', '1.0', 'psu', 'Fair', '', '', '']
+SAMPLE 3: ['CAN00154', '2008-11-12', '10:25', '0.3', 'Sal', 'VMV_3612', '', '0.08', '---', 'Fair', '', '', '']
+SAMPLE 4: ['CAN00154', '2009-05-20', '10:40', '0.3', 'Sal', 'VMV_3612', '', '0.09', '---', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Selenium.csv
+SIZE: 8464651 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Se-Dis', '0', '<', '0.001', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Se-Tot', '0', '<', '0.001', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Se-Dis', '0', '<', '0.001', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Se-Tot', '0', '<', '0.001', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Silicon.csv
+SIZE: 12028803 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00080', '2019-03-13', '12:00', '0.3', 'SiO2-Tot', '0', '', '8.3', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00080', '2019-10-24', '12:00', '0.3', 'SiO2-Tot', '0', '', '9.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00080', '2020-03-11', '12:00', '0.3', 'SiO2-Tot', '0', '', '8.4', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00080', '2020-10-22', '12:00', '0.3', 'SiO2-Tot', '0', '', '9.0', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Silver.csv
+SIZE: 6455197 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 213: invalid start byte
+
+FILE: data/raw/GFQA_v3\Sodium.csv
+SIZE: 22092785 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Na-Dis', '0', '', '150.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Na-Tot', '0', '', '145.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Na-Dis', '0', '', '22.4', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Na-Tot', '0', '', '20.4', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Strontium.csv
+SIZE: 4416292 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00080', '2008-09-30', '12:00', '0.3', 'Sr-Tot', '0', '', '0.124', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00080', '2019-03-13', '12:00', '0.3', 'Sr-Tot', '0', '', '0.1384', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00080', '2019-10-24', '12:00', '0.3', 'Sr-Tot', '0', '', '0.1329', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00080', '2020-03-11', '12:00', '0.3', 'Sr-Tot', '0', '', '0.1249', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Sulfur.csv
+SIZE: 12660420 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'SO4-Tot', '0', '', '278.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2012-03-14', '12:20', '0.3', 'SO4-Tot', '0', '', '121.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-06-06', '13:20', '0.3', 'SO4-Tot', '0', '', '182.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-09-18', '08:50', '0.3', 'SO4-Tot', '0', '', '276.0', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Surfactant.csv
+SIZE: 19863809 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 214: invalid start byte
+
+FILE: data/raw/GFQA_v3\Temperature.csv
+SIZE: 64598192 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb0 in position 211: invalid start byte
+
+FILE: data/raw/GFQA_v3\Thallium.csv
+SIZE: 6340339 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00071', '2019-01-15', '12:00', '0.3', 'Tl-Tot', '0', '<', '0.0001', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00071', '2019-01-15', '12:00', '0.3', 'Tl-Tot', '0', '<', '0.0001', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00071', '2019-02-05', '12:00', '0.3', 'Tl-Tot', '0', '<', '0.0001', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00071', '2019-02-05', '12:00', '0.3', 'Tl-Tot', '0', '<', '0.0001', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Tin.csv
+SIZE: 5106857 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00071', '2019-01-15', '12:00', '0.3', 'Sn-Tot', '0', '<', '0.0013', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00071', '2019-01-15', '12:00', '0.3', 'Sn-Tot', '0', '<', '0.0013', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00071', '2019-02-05', '12:00', '0.3', 'Sn-Tot', '0', '<', '0.0013', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00071', '2019-02-05', '12:00', '0.3', 'Sn-Tot', '0', '<', '0.0013', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Titanium.csv
+SIZE: 3537495 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 212: invalid start byte
+
+FILE: data/raw/GFQA_v3\Tungsten.csv
+SIZE: 1695341 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 219: invalid start byte
+
+FILE: data/raw/GFQA_v3\Uranium.csv
+SIZE: 6133587 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['AUT00009', '2021-01-12', '12:00', '0.0', 'U-Dis', '0', '', '0.00102', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['AUT00009', '2021-01-12', '12:00', '0.0', 'U-Tot', '0', '', '0.00103', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['AUT00009', '2021-02-01', '12:00', '0.0', 'U-Dis', '0', '', '0.00101', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['AUT00009', '2021-02-01', '12:00', '0.0', 'U-Tot', '0', '', '0.00103', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Vanadium.csv
+SIZE: 9224939 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['BEL00071', '2006-01-16', '12:00', '0.0', 'V-Tot', '0', '', '0.0036', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['BEL00071', '2006-01-16', '12:00', '0.0', 'V-Tot', '0', '', '0.0036', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['BEL00071', '2006-02-08', '12:00', '0.0', 'V-Tot', '0', '', '0.0029', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['BEL00071', '2006-02-08', '12:00', '0.0', 'V-Tot', '0', '', '0.0029', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Volatile_Organic_Compounds.csv
+SIZE: 209592499 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 215: invalid start byte
+
+FILE: data/raw/GFQA_v3\Water.csv
+SIZE: 32376044 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00003', '2018-08-22', '10:45', '0.25', 'TDS', '0', '', '73704.0', 'mg/l', 'Pending review', '', '', '']
+SAMPLE 2: ['ARG00003', '2018-11-15', '15:47', '0.2', 'TDS', '0', '', '97.2', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00003', '2019-02-21', '18:21', '0.2', 'TDS', '0', '', '95.0', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00003', '2019-05-08', '15:06', '0.18', 'TDS', '0', '', '93.0', 'mg/l', 'Fair', '', '', '']
+
+FILE: data/raw/GFQA_v3\Yttrium.csv
+SIZE: 1363570 bytes
+ERROR: 'utf-8' codec can't decode byte 0xb5 in position 219: invalid start byte
+
+FILE: data/raw/GFQA_v3\Zinc.csv
+SIZE: 26785044 bytes
+COLUMNS: ['GEMS Station Number', 'Sample Date', 'Sample Time', 'Depth', 'Parameter Code', 'Analysis Method Code', 'Value Flags', 'Value', 'Unit', 'Data Quality', 'Integrated Value', 'Remark', 'License Information']
+SAMPLE 1: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Zn-Dis', '0', '', '0.002', 'mg/l', 'Fair', '', '', '']
+SAMPLE 2: ['ARG00014', '2011-09-06', '11:30', '0.3', 'Zn-Tot', '0', '', '0.055', 'mg/l', 'Fair', '', '', '']
+SAMPLE 3: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Zn-Dis', '0', '', '0.014', 'mg/l', 'Fair', '', '', '']
+SAMPLE 4: ['ARG00014', '2012-03-14', '12:20', '0.3', 'Zn-Tot', '0', '', '0.484', 'mg/l', 'Fair', '', '', '']

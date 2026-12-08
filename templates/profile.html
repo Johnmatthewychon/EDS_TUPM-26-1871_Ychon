@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>My Profile</h1>
+<p>Email: {{ current_user.email }}</p>
+<p>Role: {{ current_user.role }}</p>
+{% if current_user.image_filename %}
+<img width="150" src="{{ url_for('static', filename='uploads/' + current_user.image_filename) }}">
+{% endif %}
+<form method="POST" enctype="multipart/form-data">
+<input name="display_name" placeholder="Display name" value="{{ current_user.display_name }}">
+<input type="file" name="image" accept=".jpg,.jpeg,.png">
+<button type="submit">Update Profile</button>
+</form>
+{% endblock %}

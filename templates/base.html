@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ychon Flask App</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<nav>
+<a href="/">Home</a> |
+<a href="/about">About</a> |
+<a href="/contact">Contact</a> |
+{% if current_user.is_authenticated %}
+<a href="/students">Students</a> |
+<a href="/profile">Profile</a> |
+<a href="/logout">Logout</a>
+{% else %}
+<a href="/register">Register</a> |
+<a href="/login">Login</a>
+{% endif %}
+</nav>
+{% with messages = get_flashed_messages() %}
+{% for message in messages %}<p class="message">{{ message }}</p>{% endfor %}
+{% endwith %}
+<main>{% block content %}{% endblock %}</main>
+</body>
+</html>
